@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguistAI | Voice Translator (En-Fi)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="A real-time voice translator between English and Finnish with a premium, seamless interface.">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <main class="glass-container">
+        <header>
+            <div class="brand">
+                <span class="icon">🌐</span>
+                <h1>Linguist<span>AI</span></h1>
+            </div>
+            <div class="status-badge" id="statusBadge">
+                <span class="pulse"></span>
+                <span id="statusText">Ready</span>
+            </div>
+        </header>
+
+        <section class="translation-mode">
+            <div class="mode-label active" id="label-en">English</div>
+            <button class="toggle-btn" id="toggleMode" aria-label="Switch languages">
+                <span class="toggle-track">
+                    <span class="toggle-thumb">
+                        <span class="arrow">⇄</span>
+                    </span>
+                </span>
+            </button>
+            <div class="mode-label" id="label-fi">Finnish</div>
+        </section>
+
+        <section class="display-grid">
+            <div class="display-card source">
+                <h3>Original</h3>
+                <div class="content-box" id="sourceText">
+                    <p class="placeholder">Start speaking...</p>
+                </div>
+            </div>
+            <div class="display-card target">
+                <h3>Translation</h3>
+                <div class="content-box" id="targetText">
+                    <p class="placeholder">Translation will appear here...</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <button class="action-btn" id="startBtn">
+                <span class="btn-icon">🎤</span>
+                <span id="btnText">Start Listening</span>
+            </button>
+            <div class="info-footer">
+                <p>Translating to: <strong id="targetLangOutput">Finnish</strong></p>
+                <div class="latency-indicator" title="Real-time translation active">
+                    <span class="dot"></span> Low Latency
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
